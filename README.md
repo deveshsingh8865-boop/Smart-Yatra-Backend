@@ -1,4 +1,4 @@
-﻿# Smart Yatra Backend
+# Smart Yatra Backend
 
 Backend API for Smart Yatra, an AI-powered travel assistant mobile application.
 
@@ -30,17 +30,32 @@ Backend API for Smart Yatra, an AI-powered travel assistant mobile application.
 
 ## Installation
 
-Clone the repository:
+Install dependencies:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
-cd smart-yatra-backend
+npm install
+```
+
+Start the server:
+
+```bash
+npm start
+```
+
+## Environment Variables
+
+Configure these variables:
+
+- `PORT`
+- `NODE_ENV`
+- `MONGO_URI`
+- `JWT_SECRET`
+
+Never upload `.env` or expose database credentials.
 
 ## Deployment
 
 The backend is intended for deployment on Render with MongoDB Atlas as its cloud database.
-
-Configure environment variables in Render. Never upload `.env` or expose database credentials.
 
 ## Security
 
